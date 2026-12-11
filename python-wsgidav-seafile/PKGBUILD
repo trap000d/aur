@@ -3,7 +3,7 @@
 
 _pkgname=wsgidav-seafile
 pkgname=python-${_pkgname}
-pkgver=14.0.11
+pkgver=14.0.12
 pkgrel=1
 pkgdesc="Seafile webdav server"
 arch=('any')
@@ -22,7 +22,7 @@ makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools
 
 conflicts=('python-wsgidav')
 source=("${url}/archive/v${pkgver}-server.tar.gz")
-sha256sums=('5f895b673983c229b1250efd5b5b6fe02688e49fe31dab67d800d2ceb5162f51')
+sha256sums=('7530b7487e365b6e4ce8342fa072429601de04b9a389a82d2a4c012d87544bfe')
 
 prepare() {
   cd "$srcdir/seafdav-$pkgver-server"
